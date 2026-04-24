@@ -1,0 +1,78 @@
+INFO:     Will watch for changes in these directories: ['C:\\Users\\ryoto\\OneDrive\\Desktop\\AI Invest\\backend']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [14520] using StatReload
+INFO:     Started server process [14420]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:54973 - "GET /api/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51976 - "GET /api/trades?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60195 - "GET /api/ai-decisions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53803 - "GET /api/auto-trade HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55928 - "GET /api/investors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55926 - "GET /api/news?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55941 - "GET /api/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64768 - "GET /api/prices HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55944 - "POST /api/auto-trade/true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55947 - "POST /api/ai-trade HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53441 - "GET /api/trades?limit=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53448 - "GET /api/auto-trade HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56734 - "GET /api/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56739 - "GET /api/auto-trade HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56737 - "GET /api/ai-decisions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56736 - "GET /api/trades?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56741 - "GET /api/news?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60387 - "GET /api/investors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56735 - "GET /api/prices HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64873 - "GET /api/trades?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64871 - "GET /api/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64877 - "GET /api/auto-trade HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64876 - "GET /api/ai-decisions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64879 - "GET /api/news?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62609 - "GET /api/investors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64872 - "GET /api/prices HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51878 - "GET /api/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51883 - "GET /api/auto-trade HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51881 - "GET /api/ai-decisions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51880 - "GET /api/trades?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51885 - "GET /api/news?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53034 - "GET /api/investors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51879 - "GET /api/prices HTTP/1.1" 200 OK
+WARNING:  StatReload detected changes in 'simulation_trader.py'. Reloading...
+INFO:     127.0.0.1:58911 - "GET /api/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64061 - "GET /api/trades?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63312 - "GET /api/auto-trade HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63311 - "GET /api/ai-decisions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58792 - "GET /api/investors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58790 - "GET /api/news?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64059 - "GET /api/prices HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63460 - "GET /api/auto-trade HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63453 - "GET /api/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63457 - "GET /api/trades?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63458 - "GET /api/ai-decisions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55291 - "GET /api/investors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55289 - "GET /api/news?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57699 - "GET /api/history/AAPL?period=1mo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55293 - "GET /api/predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63454 - "GET /api/prices HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51931 - "GET /api/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51934 - "GET /api/trades?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50580 - "GET /api/auto-trade HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50579 - "GET /api/ai-decisions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50582 - "GET /api/news?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57289 - "GET /api/investors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51935 - "GET /api/prices HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61526 - "GET /api/investors/active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56608 - "GET /api/auto-trade HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55914 - "GET /api/ai-decisions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55910 - "GET /api/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55915 - "GET /api/trades?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56610 - "GET /api/news?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62161 - "GET /api/investors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55911 - "GET /api/prices HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52911 - "GET /api/auto-trade HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52908 - "GET /api/trades?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53238 - "GET /api/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52910 - "GET /api/ai-decisions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52913 - "GET /api/news?limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50764 - "GET /api/investors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52907 - "GET /api/prices HTTP/1.1" 200 OK
